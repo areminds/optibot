@@ -1,0 +1,15 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+
+# AWS CDK & local emulator state
+cdk.out/
+.cdk.staging/
+template.yaml
+*.zip
